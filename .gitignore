@@ -1,0 +1,4 @@
+# local Neovim state
+*.log
+.DS_Store
+Desktop.ini
