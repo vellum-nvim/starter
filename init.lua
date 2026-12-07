@@ -24,14 +24,23 @@ else
     })
 end
 
-require("config.options")
+local keymaps = require("config.keymaps")
 
-local extra = require("config.extra")
+if vim.g.vscode ~= nil then
+    require("vellum.vscode").setup({
+        keymaps = keymaps,
+        plugins = require("plugins.vscode"),
+    })
+else
+    require("config.options")
 
-require("vellum").setup({
-    preset = "balanced",
-    extras = extra.extras or {},
-    keymaps = require("config.keymaps"),
-    plugins = require("plugins"),
-    lsp = extra.lsp or {},
-})
+    local extra = require("config.extra")
+
+    require("vellum").setup({
+        preset = "balanced",
+        extras = extra.extras or {},
+        keymaps = keymaps,
+        plugins = require("plugins"),
+        lsp = extra.lsp or {},
+    })
+end
