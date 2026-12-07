@@ -156,7 +156,7 @@ require("vellum.vscode").setup({
 })
 ```
 
-The profile enables the `vscode` preset (grug-far, hop, autopairs, surround), maps LSP, git, terminal, file, and theme actions to VS Code, installs the extension clipboard and notifications, and loads only a minimal core. It does not load `lua/config/options.lua`, `lua/config/extra.lua`, `lua/plugins/user.lua`, LSP, treesitter parsers, the standalone UI, or the theme.
+The profile enables the `vscode` preset (grug-far, hop, autopairs, surround), maps LSP, git, terminal, file, and theme actions to VS Code, installs the extension clipboard and notifications, and loads only a minimal core: common options, the read-only observability commands, FileType defaults, and keymaps. It does not register the updater, profile, check, clean, build, terminal, or misc commands, and it does not load `lua/config/options.lua`, `lua/config/extra.lua`, `lua/plugins/user.lua`, LSP, treesitter parsers, the standalone UI, or the theme.
 
 ## Update
 
@@ -180,7 +180,7 @@ The starter is a template, not a plugin. Update it by copying the files you want
 - `:VellumCheck` loads every plugin and reports failures.
 - `:checkhealth vellum` checks Neovim, Git, plugins, LSP, and the core dependencies.
 - `:VellumProfile` shows what loaded, what is still lazy, and any failed plugins.
-- Inside VS Code, LSP and language extras do not load by design: the profile uses VS Code's LSP and `:VellumLsp` stays empty.
+- Inside VS Code, LSP and language extras do not load by design: the profile uses VS Code's LSP and `:VellumLsp` stays empty. The profile also registers only the observability commands, so the updater, profile, check, clean, build, terminal, and misc commands are missing there.
 - If the first start fails because the network is unavailable, clone Vellum and run with `VELLUM_SOURCE` set.
 - Read `:help vellum` or the [Vellum README](https://github.com/vellum-nvim/vellum.nvim) for core options and lifecycle commands.
 

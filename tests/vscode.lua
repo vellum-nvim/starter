@@ -9,6 +9,12 @@ assert(vim.o.number == false, "the starter applied the standalone UI in VS Code"
 assert(vim.o.relativenumber == false, "the starter applied the standalone UI in VS Code")
 assert(vim.fn.maparg(" w", "n") ~= "", "starter keymap <leader>w is missing in VS Code")
 assert(vim.fn.exists(":VellumInfo") == 2, "VellumInfo command is missing from the starter")
+assert(vim.fn.exists(":VellumConfig") == 2, "VellumConfig command is missing from the starter")
+assert(vim.fn.exists(":VellumLsp") == 2, "VellumLsp command is missing from the starter")
+assert(vim.fn.exists(":VellumExtras") == 2, "VellumExtras command is missing from the starter")
+assert(vim.fn.exists(":VellumTerm") == 0, "the VS Code profile should not register terminal commands")
+assert(vim.fn.exists(":VellumUpdate") == 0, "the VS Code profile should not register lifecycle commands")
+assert(vim.fn.exists(":LspInfo") == 0, "the VS Code profile should not register misc commands")
 
 print("vellum starter vscode ok")
 vim.cmd("qa!")
