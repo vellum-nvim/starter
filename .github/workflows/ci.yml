@@ -34,7 +34,9 @@ jobs:
           version: 2.6.0
           args: --check lua tests init.lua
 
-      - name: Starter smoke test
+      - name: Starter smoke tests
         env:
           VELLUM_SOURCE: ${{ github.workspace }}/vellum.nvim
-        run: nvim --headless --noplugin -u init.lua -c "luafile tests/smoke.lua" -c "cq"
+        run: |
+          nvim --headless --noplugin -u init.lua -c "luafile tests/smoke.lua" -c "cq"
+          nvim --headless --noplugin --cmd "let g:vscode=1" -u init.lua -c "luafile tests/vscode.lua" -c "cq"
