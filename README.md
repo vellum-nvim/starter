@@ -2,7 +2,7 @@
 
 A ready-to-use Neovim configuration built on [vellum.nvim](https://github.com/vellum-nvim/vellum.nvim). It is the entry point for people who want Vellum's defaults without writing the installation and `setup()` wiring themselves.
 
-Vellum is a distribution core, not a complete configuration. This repository supplies the missing `init.lua`: it installs Vellum with `vim.pack`, selects the `balanced` preset, enables the `lang.lua` extra, and keeps personal changes in `lua/config` and `lua/plugins`. Inside vscode-neovim the same files route to the official `vellum.vscode` profile instead.
+This repository supplies the `init.lua` that installs Vellum with `vim.pack`, selects the `balanced` preset, enables the `lang.lua` extra, and keeps personal changes in `lua/config` and `lua/plugins`. Inside vscode-neovim the same files route to the official `vellum.vscode` profile instead.
 
 ## Requirements
 
