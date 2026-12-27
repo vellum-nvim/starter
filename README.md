@@ -6,7 +6,7 @@ This repository supplies the `init.lua` that installs Vellum with `vim.pack`, se
 
 ## Requirements
 
-- Neovim 0.12.0 or newer, with `vim.pack`.
+- Neovim 0.13.0 or newer, with `vim.pack`.
 - Git, so `vim.pack` can install Vellum and its plugins.
 - A C compiler, `cmake`, `cargo`, `node`/`npm`, `python3`, and `gzip` or `7z` for the default plugin set. `:checkhealth vellum` reports what is missing and which tools are optional.
 - A Nerd Font for the default icons.
